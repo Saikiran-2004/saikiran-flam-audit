@@ -1,0 +1,1 @@
+These CSV snapshots are transcribed from the Colab results shared during the assignment. Ratios are recalculated from the reported integer counts, retaining precision. The consolidated scripts write fresh results into `reproduced/` so that reruns do not overwrite the observed evidence.
